@@ -4,7 +4,7 @@ function App() {
   return (
     <div className="container">
       <nav>
-        <h2>CloudDeploy</h2>
+        <h2>CloudDeploy V2</h2>
         <span>AWS Amplify Project</span>
       </nav>
 
@@ -12,13 +12,14 @@ function App() {
         <div className="badge">✓ Deployment Ready</div>
 
         <h1>
-          Welcome to <span>CloudDeploy</span>
+          Welcome to <span>CloudDeploy V2</span>
         </h1>
 
-        <p>
-          Successfully built using React and Vite.
-          Ready for deployment using AWS Amplify.
-        </p>
+        
+          <p>
+             Successfully deployed using AWS Amplify CI/CD!
+          </p>
+        
 
         <div className="card">
           <h3>Application Status</h3>
