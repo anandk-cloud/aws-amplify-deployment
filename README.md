@@ -1,16 +1,51 @@
-# React + Vite
+# AWS Amplify – React Application Deployment
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+## Project Overview
 
-Currently, two official plugins are available:
+This project demonstrates the deployment of a React-based web application using AWS Amplify Hosting.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Technologies Used
 
-## React Compiler
+- React.js
+- Vite
+- JavaScript
+- Git
+- GitHub
+- AWS Amplify
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Project Features
 
-## Expanding the Oxlint configuration
+- Responsive React frontend
+- Vite production build
+- GitHub source code integration
+- Automated CI/CD deployment using AWS Amplify
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Local Development
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start development server:
+
+```bash
+npm run dev
+```
+
+## Production Build
+
+```bash
+npm run build
+```
+
+Production files are generated inside the `dist` directory.
+
+## Deployment Architecture
+
+Developer → Git → GitHub → AWS Amplify → CloudFront → End Users
+
+## Deployment Objective
+
+To understand frontend application hosting, GitHub integration, automated builds and continuous deployment using AWS Amplify.
