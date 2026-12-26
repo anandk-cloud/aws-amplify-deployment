@@ -25,8 +25,8 @@ function App() {
           <h3>Application Status</h3>
           <p>Frontend: React</p>
           <p>Build Tool: Vite</p>
-          <p>Hosting: AWS Amplify (Upcoming)</p>
-          <p>CI/CD: GitHub Integration (Upcoming)</p>
+          <p>Hosting: AWS Amplify (Active)</p>
+          <p>CI/CD: GitHub Integration (Active)</p>
         </div>
 
         <footer>
